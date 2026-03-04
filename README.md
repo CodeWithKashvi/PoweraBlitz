@@ -1,7 +1,4 @@
-
-  # SaaS Product Design
-
-  This is a code bundle for SaaS Product Design. The original project is available at https://www.figma.com/design/WyuQjiUASblg0kKEdZ8ora/SaaS-Product-Design.
+he original project is available at https://www.figma.com/design/WyuQjiUASblg0kKEdZ8ora/SaaS-Product-Design.
 
   ## Running the code
 
